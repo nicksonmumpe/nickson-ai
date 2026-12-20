@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research Agent</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="workspace">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">OpenAI research workspace</p>
+        <h1>Research Agent</h1>
+      </div>
+      <div class="status" id="status"><span></span> API ready</div>
+    </header>
+
+    <section class="research-panel">
+      <label for="query">Research question</label>
+      <div class="prompt-row">
+        <textarea id="query" rows="3" placeholder="What would you like to investigate?"></textarea>
+        <button id="submit" type="button">Research</button>
+      </div>
+      <div class="options">
+        <label for="results">Sources</label>
+        <select id="results">
+          <option value="4">4</option>
+          <option value="6" selected>6</option>
+          <option value="8">8</option>
+          <option value="10">10</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="report" id="report" aria-live="polite">
+      <div class="empty-state">
+        <p>Enter a question to begin.</p>
+        <small>The agent will search the web, inspect sources, and produce a cited report.</small>
+      </div>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

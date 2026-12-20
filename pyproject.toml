@@ -1,0 +1,15 @@
+[project]
+name = "terminal-research-agent"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+  "openai>=1.68",
+  "requests>=2.32",
+  "beautifulsoup4>=4.13",
+  "ddgs>=9.0",
+  "fastapi>=0.115",
+  "uvicorn>=0.34",
+]
+
+[project.scripts]
+research-agent = "research_agent:main"
